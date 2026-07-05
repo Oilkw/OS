@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "pryaniki",
+  "version": "1.0.01",
+  "name": "pryaniki client",
+  "description": "Custom Minecraft client with shader-based rendering",
+  "authors": [
+    "You"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/pryaniki/textures/capes/cape.png",
+  "environment": "client",
+  "entrypoints": {
+    "preLaunch": [
+      "pryaniki.util.mods.config.wave.WaveCapesConfigOverride"
+    ],
+    "client": [
+      "pryaniki.Initialization"
+    ]
+  },
+  "mixins": [
+    "mixins.json"
+  ],
+  "accessWidener": "accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

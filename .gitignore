@@ -1,0 +1,41 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Fabric Loom / Minecraft run directories
+run/
+runs/
+
+# IDEs and editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# Java build output
+*.class
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Logs
+*.log
+logs/
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,62 @@
+﻿{
+  "kolokolnia_kill": {
+    "sounds": [
+      "pryaniki:kolokolnia_kill"
+    ]
+  },
+  "moan1": {
+    "sounds": [
+      "pryaniki:moan1"
+    ]
+  },
+  "moan2": {
+    "sounds": [
+      "pryaniki:moan2"
+    ]
+  },
+  "moan3": {
+    "sounds": [
+      "pryaniki:moan3"
+    ]
+  },
+  "moan4": {
+    "sounds": [
+      "pryaniki:moan4"
+    ]
+  },
+  "module_disable": {
+    "sounds": [
+      "pryaniki:module_disable"
+    ]
+  },
+  "module_enable": {
+    "sounds": [
+      "pryaniki:module_enable"
+    ]
+  },
+  "off": {
+    "sounds": [
+      "pryaniki:off"
+    ]
+  },
+  "on": {
+    "sounds": [
+      "pryaniki:on"
+    ]
+  },
+  "crime": {
+    "sounds": [
+      "pryaniki:crime"
+    ]
+  },
+  "metallic": {
+    "sounds": [
+      "pryaniki:metallic"
+    ]
+  },
+  "welcome": {
+  "sounds": [
+    "pryaniki:welcome"
+  ]
+}
+}

@@ -1,0 +1,9 @@
+Summary for dist\input-named.jar
+Decompiled with CFR 0.152
+
+
+pryaniki.modules.impl.combat.ProjectileHelper
+----------------------------
+
+isValidWeaponState(net.minecraft.item.ItemStack )
+  Unable to fully structure code
